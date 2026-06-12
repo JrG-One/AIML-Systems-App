@@ -1,0 +1,86 @@
+name: aimlsystems_2026
+description: "AIMLSystems 2026 - Official Conference App"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+  firebase_storage: any
+  firebase_messaging: any
+
+  # State Management
+  provider: any
+
+  # Auth
+  google_sign_in: any
+
+  # UI & Styling
+  google_fonts: any
+  flutter_svg: any
+  shimmer: any
+  cached_network_image: any
+
+  # QR Code
+  qr_flutter: any
+  mobile_scanner: any
+
+  # Notifications
+  flutter_local_notifications: any
+
+  # Image
+  image_picker: any
+  image: any
+
+  # PDF
+  pdf: any
+  printing: any
+
+  # Share
+  share_plus: any
+
+  # Screenshots
+  screenshot: any
+
+  # Utilities
+  intl: any
+  url_launcher: any
+  http: ^1.6.0
+  nearby_connections: ^4.3.0
+  permission_handler: ^12.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
